@@ -1,0 +1,201 @@
+Train_ID,Train_Number,Train_Name,Train_Type,Train_Category,Pantry_Available,Total_Coaches,Engine_Type,Max_Speed,Ownership
+1,12424,New Delhi - Dibrugarh Rajdhani Express,Passenger,Passenger,No,20,Electric,80,Private
+2,12952,Mumbai Central - New Delhi Rajdhani Express,Express,Mail,Yes,19,Electric,80,Govt
+3,12301,Howrah - New Delhi Rajdhani Express,Passenger,Passenger,No,11,Electric,80,Govt
+4,12002,New Delhi - Habibganj Shatabdi Express,Passenger,Mail,Yes,14,Diesel,80,Private
+5,22436,New Delhi - Varanasi Vande Bharat Express,Express,Passenger,Yes,22,Electric,100,Govt
+6,12626,New Delhi - Trivandrum Kerala Express,Express,Passenger,No,14,Electric,160,Govt
+7,12860,Howrah - Mumbai CSMT Gitanjali Express,Passenger,Passenger,No,15,Electric,110,Govt
+8,12925,Mumbai Central - Amritsar Paschim Express,Superfast,Passenger,No,12,Electric,110,Private
+9,12615,Chennai Central - New Delhi Grand Trunk Express,Passenger,Mail,Yes,17,Electric,110,Govt
+10,12621,Chennai Central - New Delhi Tamil Nadu Express,Passenger,Passenger,Yes,22,Electric,110,Private
+11,12124,Pune - Mumbai CSMT Deccan Queen,Passenger,Mail,Yes,10,Electric,100,Govt
+12,12127,Mumbai CSMT - Pune Intercity Express,Passenger,Mail,No,15,Electric,130,Govt
+13,12260,Sealdah - New Delhi Duronto Express,Express,Mail,Yes,13,Electric,160,Govt
+14,12222,Howrah - Pune AC Duronto Express,Passenger,Mail,Yes,10,Diesel,80,Private
+15,12397,Gaya - New Delhi Mahabodhi Express,Superfast,Passenger,Yes,24,Diesel,130,Govt
+16,12555,Gorakhpur - Hisar Gorakhdham Express,Express,Mail,Yes,16,Electric,110,Govt
+17,12801,Puri - New Delhi Purushottam Express,Superfast,Mail,Yes,18,Electric,130,Govt
+18,12321,Howrah - Mumbai CSMT Mail (via Chheoki),Superfast,Mail,Yes,22,Electric,160,Govt
+19,12904,Amritsar - Mumbai Central Golden Temple Mail,Superfast,Passenger,Yes,13,Diesel,80,Govt
+20,12657,KSR Bengaluru - Chennai Central Mail,Superfast,Passenger,No,13,Diesel,80,Govt
+21,12001,Habibganj - New Delhi Shatabdi Express,Express,Passenger,No,15,Diesel,160,Govt
+22,12951,New Delhi - Mumbai Central Rajdhani Express,Express,Passenger,Yes,21,Electric,160,Govt
+23,12302,New Delhi - Howrah Rajdhani Express,Superfast,Mail,Yes,24,Electric,110,Govt
+24,22435,Varanasi - New Delhi Vande Bharat Express,Superfast,Mail,No,12,Electric,80,Govt
+25,12625,Trivandrum - New Delhi Kerala Express,Express,Passenger,Yes,22,Electric,130,Govt
+26,12859,Mumbai CSMT - Howrah Gitanjali Express,Express,Mail,Yes,21,Electric,100,Private
+27,12926,Amritsar - Mumbai Central Paschim Express,Express,Mail,Yes,15,Electric,100,Govt
+28,12616,New Delhi - Chennai Central Grand Trunk Express,Passenger,Mail,Yes,16,Electric,160,Govt
+29,12622,New Delhi - Chennai Central Tamil Nadu Express,Passenger,Passenger,No,20,Electric,110,Private
+30,12123,Mumbai CSMT - Pune Deccan Queen,Passenger,Passenger,Yes,19,Electric,100,Govt
+31,12259,New Delhi - Sealdah Duronto Express,Superfast,Mail,No,19,Electric,80,Private
+32,12221,Pune - Howrah AC Duronto Express,Passenger,Passenger,Yes,12,Electric,160,Govt
+33,12398,New Delhi - Gaya Mahabodhi Express,Superfast,Passenger,Yes,16,Electric,130,Govt
+34,12556,Hisar - Gorakhpur Gorakhdham Express,Superfast,Passenger,Yes,23,Diesel,160,Govt
+35,12802,New Delhi - Puri Purushottam Express,Passenger,Passenger,Yes,12,Electric,130,Govt
+36,12322,Mumbai CSMT - Howrah Mail,Superfast,Passenger,No,22,Electric,160,Govt
+37,12903,Mumbai Central - Amritsar Golden Temple Mail,Passenger,Mail,Yes,22,Diesel,160,Govt
+38,12658,Chennai Central - KSR Bengaluru Mail,Passenger,Passenger,Yes,11,Electric,160,Govt
+39,12953,Mumbai Central - Hazrat Nizamuddin August Kranti Rajdhani,Express,Mail,No,21,Electric,130,Govt
+40,12954,Hazrat Nizamuddin - Mumbai Central August Kranti Rajdhani,Passenger,Mail,Yes,23,Electric,130,Govt
+41,12431,Thiruvananthapuram Central - Hazrat Nizamuddin Rajdhani,Express,Passenger,Yes,19,Electric,160,Govt
+42,12432,Hazrat Nizamuddin - Thiruvananthapuram Central Rajdhani,Passenger,Mail,Yes,13,Electric,100,Govt
+43,12241,Chandigarh - Amritsar Superfast Express,Passenger,Mail,Yes,21,Diesel,110,Govt
+44,12242,Amritsar - Chandigarh Superfast Express,Express,Mail,No,17,Diesel,110,Govt
+45,12009,Mumbai Central - Ahmedabad Shatabdi Express,Express,Passenger,Yes,22,Diesel,110,Govt
+46,12010,Ahmedabad - Mumbai Central Shatabdi Express,Passenger,Passenger,Yes,24,Diesel,130,Private
+47,12011,New Delhi - Kalka Shatabdi Express,Superfast,Mail,Yes,18,Diesel,130,Govt
+48,12012,Kalka - New Delhi Shatabdi Express,Express,Passenger,No,16,Diesel,100,Govt
+49,12015,New Delhi - Ajmer Shatabdi Express,Superfast,Passenger,Yes,10,Electric,110,Govt
+50,12016,Ajmer - New Delhi Shatabdi Express,Superfast,Passenger,Yes,12,Diesel,110,Govt
+51,12115,Mumbai CSMT - Solapur Siddheshwar Express,Superfast,Passenger,No,22,Electric,160,Private
+52,12116,Solapur - Mumbai CSMT Siddheshwar Express,Express,Mail,No,21,Electric,130,Govt
+53,12137,Mumbai CSMT - Firozpur Punjab Mail,Superfast,Mail,No,23,Electric,110,Govt
+54,12138,Firozpur - Mumbai CSMT Punjab Mail,Express,Passenger,Yes,18,Electric,100,Govt
+55,12303,Howrah - New Delhi Poorva Express,Superfast,Passenger,Yes,24,Diesel,100,Govt
+56,12304,New Delhi - Howrah Poorva Express,Passenger,Mail,Yes,21,Diesel,110,Private
+57,12307,Howrah - Jodhpur Express,Passenger,Mail,Yes,10,Diesel,130,Govt
+58,12308,Jodhpur - Howrah Express,Express,Passenger,Yes,18,Diesel,100,Private
+59,12311,Howrah - Kalka Netaji Express,Passenger,Mail,No,17,Diesel,160,Govt
+60,12312,Kalka - Howrah Netaji Express,Passenger,Passenger,Yes,10,Diesel,100,Govt
+61,12391,Rajgir - New Delhi Shramjeevi Express,Superfast,Passenger,No,15,Diesel,80,Private
+62,12392,New Delhi - Rajgir Shramjeevi Express,Express,Mail,Yes,14,Diesel,80,Govt
+63,12423,Dibrugarh - New Delhi Rajdhani Express,Superfast,Mail,No,15,Electric,130,Private
+64,12451,Kanpur Central - New Delhi Shram Shakti Express,Superfast,Passenger,Yes,19,Diesel,110,Govt
+65,12452,New Delhi - Kanpur Central Shram Shakti Express,Superfast,Passenger,Yes,21,Electric,130,Govt
+66,12533,Lucknow Junction - Mumbai CSMT Pushpak Express,Superfast,Mail,No,22,Electric,130,Govt
+67,12534,Mumbai CSMT - Lucknow Junction Pushpak Express,Superfast,Passenger,Yes,22,Electric,130,Govt
+68,12627,KSR Bengaluru - New Delhi Karnataka Express,Superfast,Mail,Yes,22,Diesel,130,Govt
+69,12628,New Delhi - KSR Bengaluru Karnataka Express,Superfast,Passenger,No,24,Electric,160,Private
+70,12701,Mumbai CSMT - Hyderabad Hussain Sagar Express,Express,Mail,No,14,Electric,160,Private
+71,12702,Hyderabad - Mumbai CSMT Hussain Sagar Express,Passenger,Mail,Yes,15,Diesel,100,Private
+72,12723,Hyderabad - New Delhi Telangana Express,Superfast,Mail,Yes,14,Electric,80,Govt
+73,12724,New Delhi - Hyderabad Telangana Express,Superfast,Passenger,Yes,20,Electric,130,Govt
+74,12809,Mumbai CSMT - Howrah Mail,Superfast,Passenger,No,21,Diesel,100,Govt
+75,12833,Ahmedabad - Howrah Express,Superfast,Mail,Yes,14,Diesel,80,Govt
+76,12834,Howrah - Ahmedabad Express,Superfast,Passenger,Yes,13,Electric,110,Govt
+77,12915,Ahmedabad - Delhi Ashram Express,Superfast,Mail,Yes,12,Electric,160,Govt
+78,12916,Delhi - Ahmedabad Ashram Express,Passenger,Mail,Yes,12,Diesel,80,Govt
+79,12961,Mumbai Central - Indore Avantika Express,Passenger,Passenger,No,13,Diesel,110,Govt
+80,12962,Indore - Mumbai Central Avantika Express,Superfast,Passenger,Yes,18,Electric,80,Govt
+81,14645,Delhi - Jammu Tawi Shalimar Express,Passenger,Mail,No,11,Electric,160,Govt
+82,14646,Jammu Tawi - Delhi Shalimar Express,Express,Passenger,Yes,24,Electric,160,Govt
+83,15017,Lokmanya Tilak Terminus - Gorakhpur Kashi Express,Superfast,Passenger,Yes,18,Electric,100,Govt
+84,15018,Gorakhpur - Lokmanya Tilak Terminus Kashi Express,Express,Mail,Yes,10,Electric,130,Private
+85,16345,Lokmanya Tilak Terminus - Thiruvananthapuram Netravati Express,Express,Mail,Yes,23,Electric,80,Govt
+86,16346,Thiruvananthapuram - Lokmanya Tilak Terminus Netravati Express,Superfast,Passenger,No,24,Diesel,80,Govt
+87,17017,Rajkot - Secunderabad Express,Passenger,Mail,No,24,Diesel,110,Govt
+88,17018,Secunderabad - Rajkot Express,Express,Mail,Yes,10,Electric,160,Private
+89,18005,Howrah - Jagdalpur Samaleswari Express,Superfast,Passenger,No,14,Electric,80,Private
+90,18006,Jagdalpur - Howrah Samaleswari Express,Express,Mail,Yes,15,Electric,160,Govt
+91,19015,Mumbai Central - Porbandar Saurashtra Express,Express,Mail,No,15,Electric,80,Govt
+92,19016,Porbandar - Mumbai Central Saurashtra Express,Express,Passenger,Yes,12,Diesel,100,Govt
+93,19483,Ahmedabad - Barauni Express,Express,Passenger,Yes,16,Electric,130,Govt
+94,19484,Barauni - Ahmedabad Express,Passenger,Mail,Yes,18,Electric,80,Private
+95,20805,Visakhapatnam - New Delhi Andhra Pradesh Express,Express,Mail,Yes,20,Diesel,160,Govt
+96,20806,New Delhi - Visakhapatnam Andhra Pradesh Express,Express,Passenger,Yes,21,Diesel,100,Govt
+97,22119,Mumbai CSMT - Karmali Tejas Express,Express,Passenger,Yes,19,Electric,80,Govt
+98,22120,Karmali - Mumbai CSMT Tejas Express,Passenger,Passenger,Yes,17,Diesel,110,Govt
+99,22691,KSR Bengaluru - Hazrat Nizamuddin Rajdhani Express,Express,Passenger,Yes,15,Electric,130,Govt
+100,22692,Hazrat Nizamuddin - KSR Bengaluru Rajdhani Express,Express,Mail,No,21,Diesel,80,Private
+101,12003,Lucknow - New Delhi Shatabdi Express,Passenger,Passenger,Yes,17,Electric,100,Private
+102,12004,New Delhi - Lucknow Shatabdi Express,Passenger,Passenger,Yes,21,Diesel,110,Govt
+103,12019,Howrah - Ranchi Shatabdi Express,Passenger,Mail,No,14,Electric,100,Govt
+104,12020,Ranchi - Howrah Shatabdi Express,Express,Passenger,No,17,Electric,100,Govt
+105,12021,Howrah - Barbil Jan Shatabdi Express,Passenger,Mail,Yes,19,Electric,110,Govt
+106,12022,Barbil - Howrah Jan Shatabdi Express,Passenger,Passenger,Yes,21,Electric,100,Govt
+107,12051,Mumbai CSMT - Madgaon Jan Shatabdi Express,Express,Passenger,No,13,Electric,110,Govt
+108,12052,Madgaon - Mumbai CSMT Jan Shatabdi Express,Passenger,Passenger,Yes,19,Diesel,80,Private
+109,12125,Mumbai CSMT - Pune Pragati Express,Express,Mail,No,17,Electric,110,Govt
+110,12126,Pune - Mumbai CSMT Pragati Express,Superfast,Mail,No,19,Electric,110,Govt
+111,12213,KSR Bengaluru - Delhi Sarai Rohilla Duronto,Passenger,Passenger,Yes,21,Electric,130,Govt
+112,12214,Delhi Sarai Rohilla - KSR Bengaluru Duronto,Superfast,Mail,Yes,11,Electric,110,Govt
+113,12245,Howrah - SMVT Bengaluru Duronto Express,Express,Mail,No,21,Diesel,110,Govt
+114,12246,SMVT Bengaluru - Howrah Duronto Express,Passenger,Mail,Yes,21,Diesel,80,Govt
+115,12267,Mumbai Central - Hapa Duronto Express,Express,Mail,Yes,14,Electric,130,Govt
+116,12268,Hapa - Mumbai Central Duronto Express,Superfast,Mail,No,18,Electric,160,Govt
+117,12305,Howrah - New Delhi Rajdhani Express (via Patna),Express,Mail,No,13,Electric,80,Govt
+118,12306,New Delhi - Howrah Rajdhani Express (via Patna),Passenger,Passenger,No,20,Electric,80,Govt
+119,12313,Sealdah - New Delhi Rajdhani Express,Passenger,Passenger,No,15,Electric,160,Govt
+120,12314,New Delhi - Sealdah Rajdhani Express,Superfast,Mail,No,24,Electric,110,Govt
+121,12379,Sealdah - Amritsar Jallianwala Bagh Express,Express,Passenger,No,10,Diesel,100,Govt
+122,12380,Amritsar - Sealdah Jallianwala Bagh Express,Passenger,Passenger,No,18,Diesel,130,Govt
+123,12425,New Delhi - Jammu Tawi Rajdhani Express,Superfast,Passenger,No,10,Diesel,100,Govt
+124,12426,Jammu Tawi - New Delhi Rajdhani Express,Passenger,Passenger,Yes,14,Diesel,160,Govt
+125,12433,Chennai Central - Hazrat Nizamuddin Rajdhani,Passenger,Mail,Yes,13,Diesel,80,Govt
+126,12434,Hazrat Nizamuddin - Chennai Central Rajdhani,Express,Passenger,No,22,Diesel,80,Govt
+127,12511,Gorakhpur - Kochuveli Raptisagar Express,Passenger,Passenger,No,21,Diesel,130,Private
+128,12512,Kochuveli - Gorakhpur Raptisagar Express,Express,Mail,No,22,Diesel,80,Govt
+129,12557,Muzaffarpur - Anand Vihar Sapt Kranti Express,Passenger,Mail,No,22,Electric,80,Govt
+130,12558,Anand Vihar - Muzaffarpur Sapt Kranti Express,Superfast,Passenger,No,23,Diesel,130,Govt
+131,12611,Chennai Central - Hazrat Nizamuddin Garib Rath,Passenger,Passenger,Yes,12,Electric,130,Govt
+132,12612,Hazrat Nizamuddin - Chennai Central Garib Rath,Express,Passenger,Yes,22,Electric,160,Private
+133,12715,Hazur Sahib Nanded - Amritsar Sachkhand Express,Express,Passenger,Yes,15,Electric,80,Govt
+134,12716,Amritsar - Hazur Sahib Nanded Sachkhand Express,Superfast,Passenger,Yes,11,Diesel,80,Govt
+135,12721,Hyderabad - Hazrat Nizamuddin Dakshin Express,Passenger,Passenger,Yes,12,Electric,160,Govt
+136,12722,Hazrat Nizamuddin - Hyderabad Dakshin Express,Passenger,Mail,No,14,Electric,110,Govt
+137,12811,Mumbai CSMT - Hatia Express,Superfast,Passenger,Yes,24,Electric,110,Govt
+138,12812,Hatia - Mumbai CSMT Express,Passenger,Passenger,No,18,Electric,110,Private
+139,12839,Howrah - Chennai Central Mail,Passenger,Mail,Yes,11,Diesel,160,Govt
+140,12840,Chennai Central - Howrah Mail,Express,Mail,No,19,Diesel,80,Govt
+141,12907,Bandra Terminus - Hazrat Nizamuddin Maharashtra Sampark Kranti,Passenger,Mail,Yes,17,Electric,160,Private
+142,12908,Hazrat Nizamuddin - Bandra Terminus Maharashtra Sampark Kranti,Passenger,Mail,Yes,23,Electric,160,Govt
+143,12919,Dr. Ambedkar Nagar - Shri Mata Vaishno Devi Katra Malwa Express,Superfast,Passenger,Yes,11,Electric,110,Govt
+144,12920,Shri Mata Vaishno Devi Katra - Dr. Ambedkar Nagar Malwa Express,Superfast,Passenger,No,20,Electric,100,Govt
+145,12957,Ahmedabad - New Delhi Swarna Jayanti Rajdhani,Express,Passenger,Yes,22,Diesel,80,Private
+146,12958,New Delhi - Ahmedabad Swarna Jayanti Rajdhani,Passenger,Passenger,No,14,Electric,110,Govt
+147,16525,Kanyakumari - KSR Bengaluru Island Express,Passenger,Passenger,Yes,16,Diesel,100,Govt
+148,16526,KSR Bengaluru - Kanyakumari Island Express,Passenger,Passenger,Yes,17,Electric,100,Govt
+149,17229,Thiruvananthapuram - Secunderabad Sabari Express,Express,Mail,No,10,Electric,130,Govt
+150,17230,Secunderabad - Thiruvananthapuram Sabari Express,Express,Passenger,Yes,15,Electric,80,Govt
+151,22415,Visakhapatnam - New Delhi Andhra Pradesh AC Express,Superfast,Mail,Yes,10,Diesel,100,Govt
+152,22416,New Delhi - Visakhapatnam Andhra Pradesh AC Express,Express,Mail,Yes,11,Diesel,110,Govt
+153,22439,New Delhi - Shri Mata Vaishno Devi Katra Vande Bharat Express,Passenger,Passenger,Yes,24,Electric,130,Govt
+154,22440,Shri Mata Vaishno Devi Katra - New Delhi Vande Bharat Express,Passenger,Mail,No,10,Diesel,80,Govt
+155,22625,MGR Chennai Central - KSR Bengaluru Double Decker Express,Express,Passenger,Yes,20,Electric,160,Govt
+156,22626,KSR Bengaluru - MGR Chennai Central Double Decker Express,Passenger,Mail,Yes,14,Diesel,110,Govt
+157,12005,New Delhi - Kalka Shatabdi Express,Passenger,Passenger,Yes,19,Electric,100,Govt
+158,12006,Kalka - New Delhi Shatabdi Express,Express,Mail,No,24,Electric,100,Govt
+159,12007,MGR Chennai Central - Mysuru Shatabdi Express,Express,Passenger,Yes,18,Diesel,110,Govt
+160,12008,Mysuru - MGR Chennai Central Shatabdi Express,Passenger,Passenger,Yes,15,Electric,100,Govt
+161,12025,Pune - Secunderabad Shatabdi Express,Passenger,Passenger,No,20,Diesel,130,Govt
+162,12026,Secunderabad - Pune Shatabdi Express,Passenger,Passenger,No,20,Diesel,80,Private
+163,12041,Howrah - New Jalpaiguri Shatabdi Express,Superfast,Passenger,Yes,10,Electric,130,Govt
+164,12042,New Jalpaiguri - Howrah Shatabdi Express,Superfast,Mail,Yes,22,Electric,100,Govt
+165,12105,Mumbai CSMT - Gondia Vidarbha Express,Superfast,Mail,Yes,10,Electric,160,Govt
+166,12106,Gondia - Mumbai CSMT Vidarbha Express,Express,Mail,Yes,11,Diesel,80,Private
+167,12139,Mumbai CSMT - Nagpur Sewagram Express,Superfast,Passenger,Yes,18,Electric,80,Govt
+168,12140,Nagpur - Mumbai CSMT Sewagram Express,Express,Mail,Yes,12,Electric,110,Govt
+169,12223,Lokmanya Tilak Terminus - Ernakulam AC Duronto Express,Express,Passenger,Yes,24,Electric,110,Govt
+170,12224,Ernakulam - Lokmanya Tilak Terminus AC Duronto Express,Superfast,Passenger,Yes,10,Electric,160,Govt
+171,12243,MGR Chennai Central - Coimbatore Shatabdi Express,Superfast,Mail,No,14,Electric,80,Private
+172,12244,Coimbatore - MGR Chennai Central Shatabdi Express,Superfast,Mail,No,16,Electric,160,Govt
+173,12323,Howrah - Anand Vihar Terminal Express,Passenger,Passenger,Yes,15,Electric,110,Govt
+174,12324,Anand Vihar Terminal - Howrah Express,Superfast,Mail,No,21,Electric,110,Govt
+175,12393,Rajendra Nagar Terminal - New Delhi Sampoorna Kranti Express,Passenger,Passenger,No,10,Electric,80,Private
+176,12394,New Delhi - Rajendra Nagar Terminal Sampoorna Kranti Express,Express,Passenger,Yes,14,Diesel,130,Private
+177,12403,Prayagraj - Bikaner Express,Passenger,Passenger,Yes,24,Electric,100,Govt
+178,12404,Bikaner - Prayagraj Express,Superfast,Passenger,Yes,14,Electric,110,Private
+179,12413,Ajmer - Jammu Tawi Pooja Superfast Express,Express,Passenger,Yes,15,Diesel,110,Private
+180,12414,Jammu Tawi - Ajmer Pooja Superfast Express,Express,Mail,No,12,Diesel,130,Govt
+181,12443,Haldia - Anand Vihar Terminal Anand Vihar Express,Express,Mail,Yes,14,Electric,130,Govt
+182,12444,Anand Vihar Terminal - Haldia Express,Passenger,Passenger,Yes,16,Electric,160,Govt
+183,12471,Bandra Terminus - Shri Mata Vaishno Devi Katra Swaraj Express,Superfast,Passenger,No,14,Electric,160,Private
+184,12472,Shri Mata Vaishno Devi Katra - Bandra Terminus Swaraj Express,Express,Mail,No,14,Diesel,100,Govt
+185,12531,Gorakhpur - Lucknow Intercity Express,Express,Mail,Yes,14,Electric,100,Private
+186,12532,Lucknow - Gorakhpur Intercity Express,Express,Passenger,No,19,Diesel,80,Govt
+187,12553,Barauni - New Delhi Vaishali Express,Passenger,Mail,No,19,Diesel,160,Govt
+188,12554,New Delhi - Barauni Vaishali Express,Passenger,Passenger,No,12,Diesel,110,Govt
+189,12565,Darbhanga - New Delhi Bihar Sampark Kranti Express,Superfast,Mail,Yes,10,Electric,160,Govt
+190,12566,New Delhi - Darbhanga Bihar Sampark Kranti Express,Passenger,Passenger,No,14,Electric,110,Private
+191,12601,MGR Chennai Central - Mangaluru Central Mail,Express,Mail,Yes,23,Electric,130,Private
+192,12602,Mangaluru Central - MGR Chennai Central Mail,Superfast,Passenger,No,18,Electric,160,Private
+193,12617,Ernakulam Junction - Hazrat Nizamuddin Mangala Lakshadweep Express,Express,Mail,No,23,Electric,130,Govt
+194,12618,Hazrat Nizamuddin - Ernakulam Junction Mangala Lakshadweep Express,Express,Mail,No,10,Electric,100,Govt
+195,12623,MGR Chennai Central - Thiruvananthapuram Central Mail,Passenger,Passenger,No,12,Electric,100,Govt
+196,12624,Thiruvananthapuram Central - MGR Chennai Central Mail,Superfast,Mail,No,22,Electric,80,Govt
+197,12703,Howrah - Secunderabad Falaknuma Express,Passenger,Passenger,No,22,Electric,160,Govt
+198,12704,Secunderabad - Howrah Falaknuma Express,Passenger,Mail,Yes,13,Electric,130,Govt
+199,12707,Tirupati - Hazrat Nizamuddin Andhra Pradesh Sampark Kranti Express,Superfast,Passenger,Yes,23,Electric,110,Govt
+200,12708,Hazrat Nizamuddin - Tirupati Andhra Pradesh Sampark Kranti Express,Express,Mail,Yes,10,Electric,100,Govt

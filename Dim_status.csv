@@ -1,0 +1,4 @@
+Status_ID,Status_Name,Status_Description
+1,Completed,Passenger successfully boarded and completed the journey.
+2,No-Show,Passenger did not arrive for train departure; ticket expired.
+3,Cancelled,Booking was cancelled prior to departure by either customer or operator.

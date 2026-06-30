@@ -1,0 +1,4 @@
+Payment_ID,Payment_Method,Payment_Gateway,Transaction_Fee_Percent,Secure_Auth
+1,Credit Card,Stripe / Visa-MC,1.5,Yes
+2,Debit Card,Braintree / Direct-Debit,0.8,Yes
+3,Mobile Wallet,Apple Pay / Google Pay / PayPal,1.2,Yes

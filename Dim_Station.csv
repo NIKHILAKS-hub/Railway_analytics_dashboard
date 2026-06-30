@@ -1,0 +1,51 @@
+Station_ID,Station_Code,Station_Name,City,District,State,Zone,Latitude,Longitude,Platform_Count,Station_Type,Electrified
+1,NDLS,New Delhi  ,Delhi,Delhi,Delhi,CR,12.463,91.6592,7,Terminal,Yes
+2,SBC,KSR Bengaluru ,Bangalore,Bangalore,Karnataka,CR,25.1953,84.8225,3,Junction,Yes
+3,HYB,Hyderabad Deccan ,Hyderabad,Hyderabad,Telangana,NR,11.7559,93.7737,10,Terminal,Yes
+4,ADI,Ahmedabad Junction ,Ahmedabad,Ahmedabad,Gujarat,SER,27.002,83.9749,3,Junction,Yes
+5,MAS,MGR Chennai Central ,Chennai,Chennai,Tamil Nadu,SWR,28.1757,69.4147,3,Junction,Yes
+6,KOAA,Kolkata ,Kolkata,Kolkata,West Bengal,SCR,33.9399,96.7528,3,Junction,Yes
+7,ST,Surat ,Surat,Surat,Gujarat,SCR,34.2889,84.5682,9,Terminal,Yes
+8,PUNE,Pune Junction ,Pune,Pune,Maharashtra,SCR,29.2834,83.1165,9,Junction,Yes
+9,JP,Jaipur Junction ,Jaipur,Jaipur,Rajasthan,SWR,28.5425,92.2734,10,Halt,Yes
+10,CSMT,Mumbai CST ,Mumbai,Mumbai,Maharashtra,NR,29.8288,72.5995,11,Junction,Yes
+11,NDLS,New Delhi  ,Delhi,Delhi,Delhi,WR,11.7372,77.7184,8,Junction,Yes
+12,SBC,KSR Bengaluru ,Bangalore,Bangalore,Karnataka,ER,29.9424,75.502,3,Junction,Yes
+13,HYB,Hyderabad Deccan ,Hyderabad,Hyderabad,Telangana,CR,24.2355,71.3595,3,Terminal,Yes
+14,ADI,Ahmedabad Junction ,Ahmedabad,Ahmedabad,Gujarat,NR,11.725,76.2169,8,Junction,Yes
+15,MAS,MGR Chennai Central ,Chennai,Chennai,Tamil Nadu,SER,19.3724,73.2054,6,Junction,Yes
+16,KOAA,Kolkata ,Kolkata,Kolkata,West Bengal,SWR,30.3548,95.4716,2,Terminal,Yes
+17,ST,Surat ,Surat,Surat,Gujarat,ER,18.0306,86.0066,3,Terminal,Yes
+18,PUNE,Pune Junction ,Pune,Pune,Maharashtra,SCR,20.9328,86.7796,5,Terminal,Yes
+19,JP,Jaipur Junction ,Jaipur,Jaipur,Rajasthan,NR,31.8239,78.7832,4,Junction,Yes
+20,CSMT,Mumbai CST ,Mumbai,Mumbai,Maharashtra,WR,15.9352,96.9166,2,Junction,Yes
+21,NDLS,New Delhi  ,Delhi,Delhi,Delhi,SER,31.0495,88.1168,5,Terminal,Yes
+22,SBC,KSR Bengaluru ,Bangalore,Bangalore,Karnataka,SR,26.9808,75.9245,2,Halt,Yes
+23,HYB,Hyderabad Deccan ,Hyderabad,Hyderabad,Telangana,SCR,35.3649,80.1721,5,Junction,Yes
+24,ADI,Ahmedabad Junction ,Ahmedabad,Ahmedabad,Gujarat,NR,17.0466,77.3015,7,Junction,Yes
+25,MAS,MGR Chennai Central ,Chennai,Chennai,Tamil Nadu,SWR,33.1756,88.7328,3,Terminal,Yes
+26,KOAA,Kolkata ,Kolkata,Kolkata,West Bengal,SWR,12.6181,73.9073,6,Junction,Yes
+27,ST,Surat ,Surat,Surat,Gujarat,WR,30.0697,86.1604,6,Halt,Yes
+28,PUNE,Pune Junction ,Pune,Pune,Maharashtra,SR,31.0996,81.9641,8,Junction,Yes
+29,JP,Jaipur Junction ,Jaipur,Jaipur,Rajasthan,SR,24.194,74.5407,7,Junction,Yes
+30,CSMT,Mumbai CST ,Mumbai,Mumbai,Maharashtra,SWR,20.5642,96.5462,2,Junction,Yes
+31,NDLS,New Delhi  ,Delhi,Delhi,Delhi,SWR,19.4708,96.2663,7,Junction,Yes
+32,SBC,KSR Bengaluru ,Bangalore,Bangalore,Karnataka,CR,35.6268,94.3267,7,Terminal,Yes
+33,HYB,Hyderabad Deccan ,Hyderabad,Hyderabad,Telangana,SR,36.6132,72.1324,7,Terminal,Yes
+34,ADI,Ahmedabad Junction ,Ahmedabad,Ahmedabad,Gujarat,WR,30.4983,95.2959,2,Junction,Yes
+35,MAS,MGR Chennai Central ,Chennai,Chennai,Tamil Nadu,SCR,10.3927,91.9109,11,Junction,Yes
+36,KOAA,Kolkata ,Kolkata,Kolkata,West Bengal,SER,13.8249,88.1026,3,Junction,Yes
+37,ST,Surat ,Surat,Surat,Gujarat,SWR,26.4565,88.4878,7,Junction,Yes
+38,PUNE,Pune Junction ,Pune,Pune,Maharashtra,SER,23.6976,88.5628,9,Halt,Yes
+39,JP,Jaipur Junction ,Jaipur,Jaipur,Rajasthan,SR,17.8441,91.6299,8,Terminal,Yes
+40,CSMT,Mumbai CST ,Mumbai,Mumbai,Maharashtra,ER,31.7016,81.1172,4,Junction,Yes
+41,NDLS,New Delhi  ,Delhi,Delhi,Delhi,ER,10.3673,69.7502,8,Terminal,Yes
+42,SBC,KSR Bengaluru ,Bangalore,Bangalore,Karnataka,NR,14.3572,96.3001,5,Terminal,Yes
+43,HYB,Hyderabad Deccan ,Hyderabad,Hyderabad,Telangana,SCR,27.1025,82.4477,3,Junction,Yes
+44,ADI,Ahmedabad Junction ,Ahmedabad,Ahmedabad,Gujarat,SCR,36.8937,96.269,4,Junction,Yes
+45,MAS,MGR Chennai Central ,Chennai,Chennai,Tamil Nadu,SCR,10.0938,68.8889,2,Terminal,Yes
+46,KOAA,Kolkata ,Kolkata,Kolkata,West Bengal,SCR,29.0879,89.5385,5,Terminal,Yes
+47,ST,Surat ,Surat,Surat,Gujarat,ER,36.6418,69.1632,2,Junction,Yes
+48,PUNE,Pune Junction ,Pune,Pune,Maharashtra,WR,29.0325,82.1134,3,Junction,Yes
+49,JP,Jaipur Junction ,Jaipur,Jaipur,Rajasthan,SER,16.028,85.1782,7,Junction,Yes
+50,CSMT,Mumbai CST ,Mumbai,Mumbai,Maharashtra,WR,26.3152,89.2603,4,Terminal,Yes
